@@ -21,7 +21,7 @@ const HomeAppliancesSection: React.FC = () => {
              <div className="flex -space-x-3 rtl:space-x-reverse">
                 {[1,2,3,4].map(i => (
                   <div key={i} className="w-12 h-12 rounded-full border-4 border-slate-950 overflow-hidden bg-slate-800">
-                    <img src={`https://i.pravatar.cc/100?img=${i+10}`} alt="User" />
+                    <img src={`/images/avatars/user-${i}.jpg`} alt="User" />
                   </div>
                 ))}
                 <div className="w-12 h-12 rounded-full border-4 border-slate-950 bg-blue-600 flex items-center justify-center text-white text-xs font-bold">

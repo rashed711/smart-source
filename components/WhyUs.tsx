@@ -34,7 +34,7 @@ const WhyUs: React.FC = () => {
            <div className="absolute inset-0 opacity-20 pointer-events-none">
               <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-blue-600 rounded-full blur-[150px] -translate-y-1/2 translate-x-1/2"></div>
               <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-sky-400 rounded-full blur-[120px] translate-y-1/2 -translate-x-1/2"></div>
-              <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10"></div>
+              <div className="absolute inset-0 bg-[url('/images/textures/carbon-fibre.png')] opacity-10"></div>
            </div>
            
            <div className="relative z-10">

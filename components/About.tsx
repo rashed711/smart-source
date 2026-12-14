@@ -12,18 +12,18 @@ const About: React.FC = () => {
             <div className="relative z-10 grid grid-cols-2 gap-6 md:gap-8">
               <div className="space-y-6 md:space-y-8">
                 <div className="aspect-[3/4] rounded-[2rem] md:rounded-[3.5rem] overflow-hidden shadow-2xl group">
-                  <img src="https://i.pinimg.com/1200x/a1/51/1e/a1511e4ca46e14a6c3dec9cd5437d313.jpg" alt="Tech" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" />
+                  <img src="/images/about/about-tech.jpg" alt="Tech" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" />
                 </div>
                 <div className="aspect-square rounded-[2rem] md:rounded-[3.5rem] overflow-hidden shadow-xl translate-x-8 md:translate-x-16 group">
-                  <img src="https://images.unsplash.com/photo-1593344484962-796055d4a3a4?auto=format&fit=crop&q=80&w=800" alt="Home" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" />
+                  <img src="/images/about/about-home.jpg" alt="Home" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" />
                 </div>
               </div>
               <div className="space-y-6 md:space-y-8 pt-12 md:pt-20">
                 <div className="aspect-square rounded-[2rem] md:rounded-[3.5rem] overflow-hidden shadow-xl -translate-x-8 md:-translate-x-16 group">
-                   <img src="https://i.pinimg.com/1200x/bd/f3/0e/bdf30eb4e76d2be2a9f72c865a018e50.jpg" alt="Care" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" />
+                   <img src="/images/about/about-care.jpg" alt="Care" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" />
                 </div>
                 <div className="aspect-[3/4] rounded-[2rem] md:rounded-[3.5rem] overflow-hidden shadow-2xl group">
-                  <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&q=80&w=800" alt="Office" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" />
+                  <img src="/images/about/about-office.jpg" alt="Office" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" />
                 </div>
               </div>
             </div>

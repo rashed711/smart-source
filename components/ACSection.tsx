@@ -4,10 +4,10 @@ import { Wind, Snowflake, Zap, MoveLeft, ChevronRight, ChevronLeft } from 'lucid
 import { BRANDS } from '../constants';
 
 const AC_IMAGES = [
-  "https://smartsource-eg.com/images/hvac/001.jpg",
-  "https://smartsource-eg.com/images/hvac/004.png",
-  "https://smartsource-eg.com/images/hvac/003.png",
-  "https://smartsource-eg.com/images/hvac/002.png"
+  "/images/hvac/001.jpg",
+  "/images/hvac/004.png",
+  "/images/hvac/003.png",
+  "/images/hvac/002.png"
 ];
 
 const ACSection: React.FC = () => {
@@ -63,7 +63,9 @@ const ACSection: React.FC = () => {
                       className="w-full h-full object-cover"
                       onError={(e) => {
                         const target = e.target as HTMLImageElement;
-                        target.src = "https://images.unsplash.com/photo-1585338107529-13afc5f02586?auto=format&fit=crop&q=80&w=800";
+                        if (!target.src.endsWith('/images/hvac/fallback.jpg')) {
+                          target.src = "/images/hvac/fallback.jpg";
+                        }
                       }}
                     />
                     {/* Subtle Overlay to make unit stand out */}
